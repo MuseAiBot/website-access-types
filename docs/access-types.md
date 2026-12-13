@@ -33,3 +33,7 @@
 31. Domain checks / DNS lookup / Near free
 32. Repo zips, backups / Static file download / Cheapest
 33. Local copies and backups / Local cache, no network / Free
+
+## Reading the list
+
+Start at rank 33 and move up only when the cheaper option cannot do the job.
